@@ -1,6 +1,6 @@
 ## Michael Kalajian
 
-**AI/ML engineer.** I build machine learning systems end to end, from a business question to a model that is tested, explainable and deployed. I am Principal Lab Manager at RTX / Raytheon, and I hold an MS in Computer Science (UMass Dartmouth) and an MBA in Finance (UMass Lowell). I completed the MIT Professional Education Applied AI and Data Science Program and am now finishing an MS in Software Development at Boston University.
+**AI/ML engineer.** I build machine learning systems end to end, from a business question to a model that is tested, explainable and deployed. I am Principal Lab Manager at RTX / Raytheon.
 
 **How I work:** I start from the decision the model has to support. I check the data for leakage before I trust any metric, and I report what a model can't do as clearly as what it can.
 
@@ -15,6 +15,23 @@
 | [TER: lab-access compliance platform](https://github.com/mikeklay/ter-compliance) | My MS capstone: a full-stack Flask and MySQL system on AWS ECS Fargate with 62 automated tests. It cuts weekly compliance checks from hours to about 3 seconds. |
 
 **Full portfolio:** 16 projects with code, notebooks and reports at **[ml-ai-portfolio](https://github.com/mikeklay/ml-ai-portfolio)**.
+
+### Education
+
+| Credential | Institution | Year |
+|---|---|---|
+| MS, Computer Science (GPA 3.67) | University of Massachusetts Dartmouth | 2026 |
+| Applied AI and Data Science Program (capstone: malaria detection with deep learning) | MIT Professional Education | 2026 |
+| MS, Software Development | Boston University Metropolitan College | In progress (2028) |
+| Professional Certificate in Machine Learning & Artificial Intelligence | MIT Professional Education | In progress |
+| Graduate Certificate, Computer Science | University of Massachusetts Dartmouth | 2025 |
+| MBA, Finance (GPA 3.75) | University of Massachusetts Lowell | 2022 |
+| BS, Information Technology (Magna Cum Laude) | University of Massachusetts Lowell | 2020 |
+
+### Certifications
+
+- RTX AI/ML Practitioner and AI/ML Essentials; RTX CORE Qualified (CORE Champion completing Dec 2026)
+- RTX Earned Value Management (EVM), 2025; RTX Program Management Levels 6 and 7, 2025–2026
 
 ### Toolkit
 
